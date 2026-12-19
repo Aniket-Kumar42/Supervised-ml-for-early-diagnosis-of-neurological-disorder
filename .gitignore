@@ -1,2 +1,15 @@
 alzheimers_disease_rawdata(33cols).csv
 .DS_Store
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
